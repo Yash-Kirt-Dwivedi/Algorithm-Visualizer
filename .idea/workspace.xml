@@ -5,11 +5,39 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="76283670-f638-44fc-ab44-7436dfec562b" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/AlgoViz/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AlgoViz.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Visualizer/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Visualizer/SortingVisualizer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Visualizer/Sorts/BubbleSort.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Visualizer/Sorts/GnomeSort.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Visualizer/Sorts/InsertionSort.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Visualizer/Sorts/MergeSort.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Visualizer/Sorts/QuandrixSort.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Visualizer/Sorts/RadixSort.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Visualizer/Sorts/SelectionSort.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Visualizer/Sorts/ShellSort.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Visualizer/VisualizerFrame.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/AlgoViz.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/SortingVisualizer.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/Sorts/BubbleSort.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/Sorts/GnomeSort.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/Sorts/InsertionSort.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/Sorts/MergeSort.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/Sorts/QuandrixSort.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/Sorts/RadixSort.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/Sorts/SelectionSort.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/Sorts/ShellSort.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/VisualizerFrame$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/VisualizerFrame$2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/VisualizerFrame$3.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/VisualizerFrame$4.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/VisualizerFrame$5.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/AlgoViz/Visualizer/VisualizerFrame.class" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,14 +55,14 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="Main" type="Application" factoryName="Application" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Visualizer.Main" />
@@ -45,6 +73,19 @@
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="AlgoViz" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="AlgoViz" />
+      <option name="filePath" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
