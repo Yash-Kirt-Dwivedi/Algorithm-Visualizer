@@ -1,23 +1,34 @@
 package Visualizer.Sorts;
 
-import Visualizer.SortingVisualizer;
+import Visualizer.*;
 
-public class QuandrixSort implements Runnable{
+public class QuandrixSort implements Runnable {
 
+	private Integer[] toBeSorted;
+	private VisualizerFrame frame;
+	private boolean fast;
+
+	public QuandrixSort(Integer[] toBeSorted, VisualizerFrame frame, boolean fast) {
+		this.toBeSorted = toBeSorted;
+		this.frame = frame;
+		this.fast = fast;
+	}
+
+	@Override
 	public void run() {
 		int temp = 0;
-		Integer[] toBeSorted = SortingVisualizer.toBeSorted;
 		int i = 0;
 
 		if (toBeSorted.length % 3 == 0) {
-			SortingVisualizer.isSorting=false;
+			SortingVisualizer.isSorting = false;
 			return;
 		}
 
 		boolean swapped = false;
 		int doubleCheck = 0;
 		boolean end = false;
-		while(doubleCheck < 3){
+
+		while (doubleCheck < 3) {
 			if (end) {
 				swapped = false;
 				end = false;
@@ -33,13 +44,10 @@ public class QuandrixSort implements Runnable{
 					toBeSorted[k] = temp;
 					swapped = true;
 				}
-				SortingVisualizer.frame.reDrawArray(toBeSorted, k, j);
-				try {
-					Thread.sleep(SortingVisualizer.sleep);
-				} catch (InterruptedException e) {
-					e.printStackTrace();
-				}
+				frame.reDrawArray(toBeSorted, k, j);
+				sleep();
 			}
+
 			if (j < toBeSorted.length) {
 				if (toBeSorted[j] < toBeSorted[i]) {
 					temp = toBeSorted[i];
@@ -47,12 +55,9 @@ public class QuandrixSort implements Runnable{
 					toBeSorted[j] = temp;
 					swapped = true;
 				}
-				SortingVisualizer.frame.reDrawArray(toBeSorted, j, i);
-				try {
-					Thread.sleep(SortingVisualizer.sleep);
-				} catch (InterruptedException e) {
-					e.printStackTrace();
-				}
+				frame.reDrawArray(toBeSorted, j, i);
+				sleep();
+
 				if (k < toBeSorted.length) {
 					if (toBeSorted[k] < toBeSorted[j]) {
 						temp = toBeSorted[j];
@@ -60,12 +65,8 @@ public class QuandrixSort implements Runnable{
 						toBeSorted[k] = temp;
 						swapped = true;
 					}
-					SortingVisualizer.frame.reDrawArray(toBeSorted, k, j);
-					try {
-						Thread.sleep(SortingVisualizer.sleep);
-					} catch (InterruptedException e) {
-						e.printStackTrace();
-					}
+					frame.reDrawArray(toBeSorted, k, j);
+					sleep();
 				}
 			}
 
@@ -81,6 +82,103 @@ public class QuandrixSort implements Runnable{
 			}
 		}
 
-		SortingVisualizer.isSorting=false;
+		SortingVisualizer.isSorting = false;
+	}
+
+	private void sleep() {
+		try {
+			Thread.sleep(SortingVisualizer.sleep);
+		} catch (InterruptedException e) {
+			e.printStackTrace();
+		}
 	}
 }
+
+
+
+//package Visualizer.Sorts;
+//
+//import Visualizer.SortingVisualizer;
+//
+//public class QuandrixSort implements Runnable{
+//
+//	public void run() {
+//		int temp = 0;
+//		Integer[] toBeSorted = SortingVisualizer.toBeSorted;
+//		int i = 0;
+//
+//		if (toBeSorted.length % 3 == 0) {
+//			SortingVisualizer.isSorting=false;
+//			return;
+//		}
+//
+//		boolean swapped = false;
+//		int doubleCheck = 0;
+//		boolean end = false;
+//		while(doubleCheck < 3){
+//			if (end) {
+//				swapped = false;
+//				end = false;
+//			}
+//
+//			int j = i + 1;
+//			int k = j + 1;
+//
+//			if (k < toBeSorted.length) {
+//				if (toBeSorted[k] < toBeSorted[j]) {
+//					temp = toBeSorted[j];
+//					toBeSorted[j] = toBeSorted[k];
+//					toBeSorted[k] = temp;
+//					swapped = true;
+//				}
+//				SortingVisualizer.frame.reDrawArray(toBeSorted, k, j);
+//				try {
+//					Thread.sleep(SortingVisualizer.sleep);
+//				} catch (InterruptedException e) {
+//					e.printStackTrace();
+//				}
+//			}
+//			if (j < toBeSorted.length) {
+//				if (toBeSorted[j] < toBeSorted[i]) {
+//					temp = toBeSorted[i];
+//					toBeSorted[i] = toBeSorted[j];
+//					toBeSorted[j] = temp;
+//					swapped = true;
+//				}
+//				SortingVisualizer.frame.reDrawArray(toBeSorted, j, i);
+//				try {
+//					Thread.sleep(SortingVisualizer.sleep);
+//				} catch (InterruptedException e) {
+//					e.printStackTrace();
+//				}
+//				if (k < toBeSorted.length) {
+//					if (toBeSorted[k] < toBeSorted[j]) {
+//						temp = toBeSorted[j];
+//						toBeSorted[j] = toBeSorted[k];
+//						toBeSorted[k] = temp;
+//						swapped = true;
+//					}
+//					SortingVisualizer.frame.reDrawArray(toBeSorted, k, j);
+//					try {
+//						Thread.sleep(SortingVisualizer.sleep);
+//					} catch (InterruptedException e) {
+//						e.printStackTrace();
+//					}
+//				}
+//			}
+//
+//			i += 3;
+//			if (i >= toBeSorted.length) {
+//				i = i % toBeSorted.length;
+//				end = true;
+//				if (!swapped) {
+//					doubleCheck++;
+//				} else {
+//					doubleCheck = 0;
+//				}
+//			}
+//		}
+//
+//		SortingVisualizer.isSorting=false;
+//	}
+//}
